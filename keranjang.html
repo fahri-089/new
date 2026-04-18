@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Lightbox CSS (pakai CDN saja, jangan double) -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="ulangan.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🍽 MyResto</a>
+
+        <div class="collapse navbar-collapse">
+            <span class="navbar-text text-warning me-auto ms-3 d-none d-lg-block">
+                Anda Kenyang, Kami Bahagia ❤️
+            </span>
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="ulangan.html">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="promo.html">Promo</a>
+                </li>
+                <li class="nav-item ms-lg-3">
+                    <a href="keranjang.html" active class="btn btn-warning">
+                        <i class="bi bi-cart-fill"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- main table -->
+<div class="container-fluid py-5">
+    <div container>
+        <h2 class="text-center my-5">Keranjang Belanja</h2>
+
+        <div class="table-responsive">
+            <table class="table">
+                <tr>
+                    <th</th>
+                    <th>Pesanan</th>
+                    <th>Harga</th>
+                    <th>Jumlah</th>
+                    <th>Total</th>
+                </tr>
+                <tr style="vertical-align: middle;">
+                    <td>
+                        <a 
+                        href="https://i.pinimg.com/1200x/72/a3/c9/72a3c9ff458c68493930d7735ce545eb.jpg"
+                        data-lightbox="strawberry-milkshake"
+                        data-title="Daging Sapi premium"
+                        a>
+                            <img 
+                            src="https://i.pinimg.com/1200x/72/a3/c9/72a3c9ff458c68493930d7735ce545eb.jpg"
+                            width="150px"
+                            alt="..."
+                            class="img-thumbnail d-sm-block d-none"
+                            />
+                            <label class="d-block d-sm-none">Steak Sapi Premium</label>
+                        </a>
+                    </td>
+                    <td>Steak Sapi Premium</td>
+                    <td>Rp 85.0000</td>
+                    <td>2</td>
+                    <td>170.000</td>
+                </tr>
+                <!-- pembatas 1 -->
+                 <tr style="vertical-align: middle;">
+                    <td>
+                        <a 
+                        href="https://i.pinimg.com/736x/94/18/f9/9418f92a8f3290922994575d5f01ce17.jpg"
+                        data-lightbox="strawberry-milkshake"
+                        data-title="Ayam Bakar Madu"
+                        >
+                            <img 
+                            src="https://i.pinimg.com/736x/94/18/f9/9418f92a8f3290922994575d5f01ce17.jpg"
+                            width="150px"
+                            alt="..."
+                            class="img-thumbnail d-sm-block d-none"
+                            />
+                            <label class="d-block d-sm-none">Ayam Bakar Madu</label>
+                        </a>
+                    </td>
+                    <td>Ayam Bakar Madu</td>
+                    <td>Rp 45.000</td>
+                    <td>1</td>
+                    <td>45.000</td>
+                </tr>
+                <!-- pembatas 2 -->
+                 <tr style="vertical-align: middle;">
+                    <td>
+                        <a 
+                        href="https://i.pinimg.com/736x/c8/4a/33/c84a335905a212e0a36983b3ebfd8010.jpg"
+                        data-lightbox="strawberry-milkshake"
+                        data-title="Burger Beef"
+                        >
+                            <img 
+                            src="https://i.pinimg.com/736x/c8/4a/33/c84a335905a212e0a36983b3ebfd8010.jpg"
+                            width="150px"
+                            alt="..."
+                            class="img-thumbnail d-sm-block d-none"
+                            />
+                            <label class="d-block d-sm-none">Burger Beef</label>
+                        </a>
+                    </td>
+                    <td>Burger Beef</td>
+                    <td>Rp 50.000</td>
+                    <td>2</td>
+                    <td>100.000</td>
+                </tr>
+                <!-- pembatas 3 -->
+                 <tr style="vertical-align: middle;">
+                    <td>
+                        <a 
+                        href="https://i.pinimg.com/736x/33/a2/21/33a221981c54b8affe02470c14b6f78d.jpg"
+                        data-lightbox="strawberry-milkshake"
+                        data-title="Sate Ayam"
+                        >
+                            <img 
+                            src="https://i.pinimg.com/736x/33/a2/21/33a221981c54b8affe02470c14b6f78d.jpg"
+                            width="150px"
+                            alt="..."
+                            class="img-thumbnail d-sm-block d-none"
+                            />
+                            <label class="d-block d-sm-none">Sate Ayam</label>
+                        </a>
+                    </td>
+                    <td>Sate Ayam</td>
+                    <td>Rp 45.000</td>
+                    <td>1</td>
+                    <td>44.000</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                 <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center text-light mb-1">Subscribe</h5>
+        <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning text-light">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="bg-dark text-light py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">Kafe Saya</h5>
+                <p class="text-kafe">Tempat makan enak, nyaman, dan terjangkau untuk semua kalangan.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-nav-bawah">Home</a></li>
+                    <li><a href="promo.html" class="text-nav-bawah">Promo</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <ul class="text-kontak">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl. Contoh No. 123, Surabaya</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 812 3456 7890</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>kafesaya@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; 2025 Kafe Saya. All Rights Reserved.
+        </p>
+    </div>
+
+
+</footer>
+<!-- Lightbox JS -->
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
